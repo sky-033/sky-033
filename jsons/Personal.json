@@ -1,0 +1,36 @@
+{
+  "Sujal": {
+    "CurrentFocus": "Gen & Agentic AI, Multi-Agent RAG & Competitive Programming",
+    "HowDoISeeMyselfIn5Years": "Building impactful AI systems at scale",
+    "Education": "B.Tech CSE, NIT Jamshedpur (CGPA: 9.23)",
+    "Roles": [
+      "Member @ PCON",
+      "Member @ SCSE, NIT Jamshedpur"
+    ],
+    "CompetitiveProgramming": {
+      "Codeforces": "sky_33 (Max 1541)",
+      "CodeChef": "sky_33 (3 Star)",
+      "LeetCode": "sky-33 (Knight)",
+      "ProblemsSolved": "1500+"
+    },
+    "Favorites": {
+      "Languages": [
+        "Python",
+        "C++",
+        "JavaScript"
+      ],
+      "Stack": [
+        "FastAPI",
+        "React.js",
+        "Node.js",
+        "MongoDB"
+      ],
+      "AITools": [
+        "LangChain",
+        "LangGraph",
+        "Ollama",
+        "FAISS"
+      ]
+    }
+  }
+}

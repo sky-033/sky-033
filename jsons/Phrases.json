@@ -1,0 +1,33 @@
+{
+  "Christmas": {
+    "Yes": [
+      "Merry Christmas! Hope you got zero runtime errors today.",
+      "Yes! Time to push some holiday cheer."
+    ],
+    "No": [
+      "Not yet — back to solving problems!",
+      "Nope, still shipping code."
+    ]
+  },
+  "Birthday": {
+    "Yes": [
+      "Happy Birthday, Sujal! Another year, higher rating.",
+      "Yes! Leveling up IRL today."
+    ],
+    "No": [
+      "Not today, keep grinding.",
+      "Ask me again on my birthday!"
+    ]
+  },
+  "Yes": [
+    "Yes!"
+  ],
+  "No": [
+    "Ask me tomorrow",
+    "Nope"
+  ],
+  "ErrorMessages": [
+    "API took a coffee break — check back tomorrow.",
+    "Could not fetch today's update, retrying tomorrow!"
+  ]
+}
