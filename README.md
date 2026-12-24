@@ -279,11 +279,11 @@ Looking for    → AI/ML & Software Engineering Internships
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "Run the GitHub Action to populate your first daily fact!",
-      "CoolAdviceOfTheDay": "Stay consistent — small daily progress compounds fast.",
-      "DadJokeOfTheDay": "Why do programmers prefer dark mode? Because light attracts bugs.",
+      "FunFactOfTheDay": "Barbie's full name is 'Babara Millicent Roberts.'",
+      "CoolAdviceOfTheDay": "Hold the door open for the next person.",
+      "DadJokeOfTheDay": "I went to the zoo the other day, there was only one dog in it. It was a shitzu.",
       "IsTodayChristmas?": "Ask me tomorrow",
-      "IsTodayMyBirthday?": "Not today, keep grinding."
+      "IsTodayMyBirthday?": "Ask me tomorrow"
    }
 }
 ```
