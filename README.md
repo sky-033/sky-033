@@ -279,11 +279,11 @@ Looking for    → AI/ML & Software Engineering Internships
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "The word “lethologica” describes the state of not being able to remember the word you want.",
-      "CoolAdviceOfTheDay": "Don't promise what you can't deliver.",
-      "DadJokeOfTheDay": "Toasters were the first form of pop-up notifications.",
-      "IsTodayChristmas?": "Merry Christmas! Hope you got zero runtime errors today.",
-      "IsTodayMyBirthday?": "Ask me again on my birthday!"
+      "FunFactOfTheDay": "Michigan was the first state to have roadside picnic tables.",
+      "CoolAdviceOfTheDay": "Try using an old idea.",
+      "DadJokeOfTheDay": "I went to a book store and asked the saleswoman where the Self Help section was, she said if she told me it would defeat the purpose.",
+      "IsTodayChristmas?": "Nope",
+      "IsTodayMyBirthday?": "Ask me tomorrow"
    }
 }
 ```
