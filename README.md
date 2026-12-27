@@ -279,11 +279,11 @@ Looking for    → AI/ML & Software Engineering Internships
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "Michigan was the first state to have roadside picnic tables.",
-      "CoolAdviceOfTheDay": "Try using an old idea.",
-      "DadJokeOfTheDay": "I went to a book store and asked the saleswoman where the Self Help section was, she said if she told me it would defeat the purpose.",
+      "FunFactOfTheDay": "Respiratory Disease is China's leading cause of death.",
+      "CoolAdviceOfTheDay": "The more ideas that you give away, the more ideas that will come to you.",
+      "DadJokeOfTheDay": "What is a witch's favorite subject in school? Spelling!",
       "IsTodayChristmas?": "Nope",
-      "IsTodayMyBirthday?": "Ask me tomorrow"
+      "IsTodayMyBirthday?": "Nope"
    }
 }
 ```
