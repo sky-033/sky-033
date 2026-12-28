@@ -279,11 +279,11 @@ Looking for    → AI/ML & Software Engineering Internships
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "Respiratory Disease is China's leading cause of death.",
-      "CoolAdviceOfTheDay": "The more ideas that you give away, the more ideas that will come to you.",
-      "DadJokeOfTheDay": "What is a witch's favorite subject in school? Spelling!",
-      "IsTodayChristmas?": "Nope",
-      "IsTodayMyBirthday?": "Nope"
+      "FunFactOfTheDay": "Relative to size, the strongest muscle in the body is the tongue.",
+      "CoolAdviceOfTheDay": "Life is better when you sing about bananas.",
+      "DadJokeOfTheDay": "This is my step ladder. I never knew my real ladder.",
+      "IsTodayChristmas?": "Ask me tomorrow",
+      "IsTodayMyBirthday?": "Ask me tomorrow"
    }
 }
 ```
