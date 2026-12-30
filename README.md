@@ -279,11 +279,11 @@ Looking for    → AI/ML & Software Engineering Internships
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "The phrase 'rule of thumb' is derived from an old English law, which stated that you couldn`t beat your wife with anything wider than your thumb.",
-      "CoolAdviceOfTheDay": "Never run with scissors.",
-      "DadJokeOfTheDay": "What do you call a pile of cats?  A Meowtain.",
+      "FunFactOfTheDay": "Thomas Edison, acclaimed inventor of the light bulb, was afraid of the dark.",
+      "CoolAdviceOfTheDay": "If you don't ask, you don't get.",
+      "DadJokeOfTheDay": "What do you do on a remote island? Try and find the TV island it belongs to.",
       "IsTodayChristmas?": "Nope",
-      "IsTodayMyBirthday?": "Not today, keep grinding."
+      "IsTodayMyBirthday?": "Ask me tomorrow"
    }
 }
 ```
