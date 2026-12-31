@@ -279,10 +279,10 @@ Looking for    → AI/ML & Software Engineering Internships
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "Thomas Edison, acclaimed inventor of the light bulb, was afraid of the dark.",
-      "CoolAdviceOfTheDay": "If you don't ask, you don't get.",
-      "DadJokeOfTheDay": "What do you do on a remote island? Try and find the TV island it belongs to.",
-      "IsTodayChristmas?": "Nope",
+      "FunFactOfTheDay": "They NEVER said “Beam me up, Scotty” on Star Trek.",
+      "CoolAdviceOfTheDay": "When something goes wrong in life, just shout 'plot twist!' and carry on.",
+      "DadJokeOfTheDay": "Child: Dad, make me a sandwich. Dad: Poof! You're a sandwich.",
+      "IsTodayChristmas?": "Nope, still shipping code.",
       "IsTodayMyBirthday?": "Ask me tomorrow"
    }
 }
