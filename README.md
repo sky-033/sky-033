@@ -279,11 +279,11 @@ Looking for    → AI/ML & Software Engineering Internships
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "They NEVER said “Beam me up, Scotty” on Star Trek.",
-      "CoolAdviceOfTheDay": "When something goes wrong in life, just shout 'plot twist!' and carry on.",
-      "DadJokeOfTheDay": "Child: Dad, make me a sandwich. Dad: Poof! You're a sandwich.",
-      "IsTodayChristmas?": "Nope, still shipping code.",
-      "IsTodayMyBirthday?": "Ask me tomorrow"
+      "FunFactOfTheDay": "There were always 56 curls in Shirley Temple`s hair.",
+      "CoolAdviceOfTheDay": "Once you find a really good friend don't do anything that could mess up your friendship.",
+      "DadJokeOfTheDay": "I accidentally took my cats meds last night. Don’t ask meow.",
+      "IsTodayChristmas?": "Nope",
+      "IsTodayMyBirthday?": "Ask me again on my birthday!"
    }
 }
 ```
