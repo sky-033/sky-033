@@ -279,11 +279,11 @@ Looking for    → AI/ML & Software Engineering Internships
       }
    },
    "RandomStuff": {
-      "FunFactOfTheDay": "There were always 56 curls in Shirley Temple`s hair.",
-      "CoolAdviceOfTheDay": "Once you find a really good friend don't do anything that could mess up your friendship.",
-      "DadJokeOfTheDay": "I accidentally took my cats meds last night. Don’t ask meow.",
-      "IsTodayChristmas?": "Nope",
-      "IsTodayMyBirthday?": "Ask me again on my birthday!"
+      "FunFactOfTheDay": "Dolphins can look in different directions with each eye. They can sleep with one eye open.",
+      "CoolAdviceOfTheDay": "Never set an alarm clock unless you know how to switch it off",
+      "DadJokeOfTheDay": "How does the moon cut his hair? Eclipse it.",
+      "IsTodayChristmas?": "Nope, still shipping code.",
+      "IsTodayMyBirthday?": "Nope"
    }
 }
 ```
